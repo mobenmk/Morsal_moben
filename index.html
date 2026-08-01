@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>❤️ عاشقانه</title>
+    <title>❤️ عاشقانه‌ترین سایت</title>
     <style>
         * {
             margin: 0;
@@ -12,39 +12,31 @@
             font-family: 'Segoe UI', Tahoma, sans-serif;
         }
         body {
+            background: #0b0b0b;
             min-height: 100vh;
             display: flex;
             justify-content: center;
             align-items: center;
             padding: 20px;
-            background: linear-gradient(-45deg, #0b0b0b, #1a0a1a, #0b1a1a, #0a0a1a);
-            background-size: 400% 400%;
-            animation: gradientBG 12s ease infinite;
-        }
-        @keyframes gradientBG {
-            0% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-            100% { background-position: 0% 50%; }
         }
         .glass {
-            background: rgba(255, 255, 255, 0.03);
+            background: rgba(255, 255, 255, 0.04);
             backdrop-filter: blur(25px);
             -webkit-backdrop-filter: blur(25px);
             border-radius: 50px;
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.9);
-            padding: 45px 35px;
-            max-width: 540px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+            padding: 40px 30px;
+            max-width: 520px;
             width: 100%;
             text-align: center;
             color: #fff;
-            position: relative;
-            z-index: 10;
+            transition: 0.3s;
         }
         .glass h1 {
-            font-size: 2.5em;
+            font-size: 2.4em;
             margin-bottom: 15px;
-            background: linear-gradient(135deg, #f7971e, #ffd200);
+            background: linear-gradient(135deg, #fcb045, #fd1d1d, #833ab4);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -53,125 +45,112 @@
             opacity: 0.8;
             margin: 12px 0;
         }
-        input,
-        select {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+        input, select {
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 255, 255, 0.12);
             border-radius: 40px;
-            padding: 16px 22px;
-            width: 88%;
+            padding: 14px 20px;
+            width: 85%;
             color: #fff;
             font-size: 1em;
             outline: none;
-            margin: 12px 0;
+            margin: 10px 0;
             text-align: center;
             transition: 0.3s;
         }
-        input:focus,
-        select:focus {
-            border-color: #f7971e;
-            box-shadow: 0 0 30px rgba(247, 151, 30, 0.15);
+        input:focus, select:focus {
+            border-color: #f5576c;
+            box-shadow: 0 0 20px rgba(245, 87, 108, 0.2);
         }
         .btn-glass {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            padding: 16px 34px;
-            border-radius: 60px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            padding: 14px 30px;
+            border-radius: 50px;
             font-size: 1.2em;
             font-weight: bold;
             color: #fff;
             cursor: pointer;
-            transition: 0.4s;
+            transition: 0.3s;
             margin: 8px;
-            backdrop-filter: blur(12px);
-            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
         }
         .btn-glass:hover {
-            background: rgba(255, 255, 255, 0.08);
-            transform: translateY(-3px) scale(1.02);
+            background: rgba(255, 255, 255, 0.15);
+            transform: scale(1.05);
         }
-        .btn-gold {
-            background: linear-gradient(135deg, #f7971e, #ffd200);
+        .btn-pink {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
             border: none;
-            color: #0a0a0a;
-            box-shadow: 0 10px 35px rgba(247, 151, 30, 0.3);
+            color: #fff;
         }
-        .btn-gold:hover {
-            transform: translateY(-5px) scale(1.05);
+        .btn-pink:hover {
+            transform: scale(1.1);
         }
         .hidden {
             display: none !important;
         }
         .emoji-big {
-            font-size: 5em;
+            font-size: 4.5em;
             display: block;
             margin: 10px 0;
         }
         .kiss-full {
-            font-size: 22em;
-            animation: pop 0.9s ease;
+            font-size: 20em;
+            animation: pop 0.8s ease;
             display: block;
             text-align: center;
-            line-height: 1.1;
+            line-height: 1.2;
             margin: 0;
         }
         @keyframes pop {
-            0% {
-                transform: scale(0) rotate(-30deg);
-                opacity: 0;
-            }
-            100% {
-                transform: scale(1) rotate(0deg);
-                opacity: 1;
-            }
+            0% { transform: scale(0) rotate(-20deg); opacity: 0; }
+            100% { transform: scale(1) rotate(0deg); opacity: 1; }
         }
         .love-percent {
-            font-size: 3.5em;
-            background: linear-gradient(135deg, #f7971e, #ffd200);
+            font-size: 3.2em;
+            background: linear-gradient(135deg, #f093fb, #f5576c);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
         .reaction {
-            font-size: 2.8em;
-            margin: 12px 0;
+            font-size: 2.5em;
+            margin: 10px 0;
         }
         .telegram-link {
             display: inline-block;
             background: linear-gradient(135deg, #1da1f2, #0a8edb);
-            padding: 18px 40px;
-            border-radius: 60px;
+            padding: 15px 35px;
+            border-radius: 50px;
             color: #fff;
             text-decoration: none;
             font-weight: bold;
             font-size: 1.3em;
-            transition: 0.4s;
-            box-shadow: 0 10px 35px rgba(29, 161, 242, 0.25);
+            transition: 0.3s;
+            border: none;
+            cursor: pointer;
         }
         .telegram-link:hover {
-            transform: translateY(-5px) scale(1.05);
+            transform: scale(1.05);
+            box-shadow: 0 0 30px rgba(29, 161, 242, 0.4);
         }
         .flex {
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 18px;
+            gap: 15px;
             align-items: center;
         }
         .no-btn {
-            transition: 0.3s;
+            transition: 0.2s;
         }
         .step {
-            animation: fadeUp 0.7s ease;
+            animation: fadeUp 0.6s ease;
         }
         @keyframes fadeUp {
-            0% {
-                opacity: 0;
-                transform: translateY(40px);
-            }
-            100% {
-                opacity: 1;
-                transform: translateY(0);
-            }
+            0% { opacity: 0; transform: translateY(30px); }
+            100% { opacity: 1; transform: translateY(0); }
         }
         .heart-rain {
             position: fixed;
@@ -185,43 +164,34 @@
         }
         .heart-rain span {
             position: absolute;
-            font-size: 2.8em;
-            animation: fall 4s linear infinite;
-            opacity: 0.7;
+            font-size: 2.5em;
+            animation: fall 3.5s linear infinite;
+            opacity: 0.8;
         }
         @keyframes fall {
-            0% {
-                transform: translateY(-150px) rotate(0deg);
-                opacity: 0;
-            }
-            20% {
-                opacity: 1;
-            }
-            100% {
-                transform: translateY(110vh) rotate(720deg);
-                opacity: 0;
-            }
+            0% { transform: translateY(-150px) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
         }
         .option-grid {
             display: flex;
             flex-wrap: wrap;
             justify-content: center;
-            gap: 14px;
-            margin: 25px 0;
+            gap: 12px;
+            margin: 20px 0;
         }
         .option-btn {
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.06);
-            padding: 14px 28px;
-            border-radius: 50px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 12px 25px;
+            border-radius: 40px;
             color: #fff;
             font-size: 1.1em;
             cursor: pointer;
             transition: 0.3s;
         }
         .option-btn:hover {
-            background: rgba(255, 255, 255, 0.08);
-            transform: translateY(-3px);
+            background: rgba(255, 255, 255, 0.15);
+            transform: scale(1.05);
         }
         .option-btn.correct {
             background: #00c851;
@@ -231,276 +201,305 @@
             background: #ff4444;
             border-color: #ff4444;
         }
+        .penalty {
+            color: #ff4444;
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
         .telegram-group-box {
-            background: rgba(255, 255, 255, 0.03);
-            border-radius: 40px;
-            padding: 30px;
-            border: 1px solid rgba(255, 255, 255, 0.04);
-            margin: 20px 0;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 30px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.06);
+            margin: 15px 0;
         }
         .big-yes {
-            font-size: 4.5em;
-            padding: 22px 55px;
+            font-size: 4em;
+            padding: 20px 50px;
             transition: 0.3s;
-        }
-        .final-milk {
-            font-size: 3em;
-            font-weight: bold;
-            background: linear-gradient(135deg, #f7971e, #ffd200);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
         }
     </style>
 </head>
 <body>
 
-    <div class="glass" id="app">
-        <!-- مرحله 0 -->
-        <div id="step0" class="step">
-            <div class="emoji-big">✨</div>
-            <h1>خوش آمدی</h1>
-            <p>اول خودتو معرفی کن</p>
-            <input type="text" id="userNameInput" placeholder="اسم خودت...">
-            <br>
-            <select id="userGenderSelect">
-                <option value="خانوم">خانوم</option>
-                <option value="آقا">آقا</option>
-            </select>
-            <br>
-            <button class="btn-glass btn-gold" id="saveUserBtn">ثبت و ادامه</button>
-        </div>
-
-        <!-- مرحله 1 -->
-        <div id="step1" class="step hidden">
-            <div class="emoji-big">💫</div>
-            <h1>عشقت رو معرفی کن</h1>
-            <p>اسم <span id="partnerLabel">آقا/خانوم</span> دلت رو بنویس</p>
-            <input type="text" id="partnerNameInput" placeholder="اسم پارتنرت...">
-            <br>
-            <button class="btn-glass btn-gold" id="savePartnerBtn">ثبت عشق</button>
-        </div>
-
-        <!-- مرحله 2 -->
-        <div id="step2" class="step hidden">
-            <div class="emoji-big">🥺</div>
-            <h1 id="question1">عاشق <span id="partnerNameDisplay1">...</span> هستی؟</h1>
-            <div class="flex">
-                <button class="btn-glass btn-gold" id="yesBtn1">بله ❤️</button>
-                <button class="btn-glass no-btn" id="noBtn1">نه</button>
-            </div>
-            <p id="noMessage1" style="margin-top:22px; min-height:45px; font-size:1.3em;"></p>
-        </div>
-
-        <!-- مرحله 3 -->
-        <div id="step3" class="step hidden">
-            <div class="kiss-full">💋</div>
-            <p style="font-size:1.8em; margin-top:20px;">بوس مخصوص خودت</p>
-            <button class="btn-glass btn-gold" id="goToStep4Btn">ادامه</button>
-        </div>
-
-        <!-- مرحله 4 -->
-        <div id="step4" class="step hidden">
-            <div class="emoji-big">💘</div>
-            <h1>چقدر عاشق <span id="partnerNameDisplay2">...</span> هستی؟</h1>
-            <div class="love-percent" id="percentDisplay">❤️ 0%</div>
-            <input type="range" min="0" max="100" value="50" id="loveSlider" style="width:88%;">
-            <div class="reaction" id="reactionDisplay">😐</div>
-            <button class="btn-glass btn-gold" id="goToStep5Btn">مرحله بعد</button>
-        </div>
-
-        <!-- مرحله 5 -->
-        <div id="step5" class="step hidden">
-            <div class="emoji-big">🤔</div>
-            <h1 id="questionText">سوال اول: <span id="partnerNameDisplay3">...</span> رو با چی می‌خوای؟</h1>
-            <div class="option-grid" id="optionsContainer"></div>
-            <p id="feedbackText" style="margin:12px 0; font-size:1.2em;"></p>
-            <div id="penaltyArea" class="hidden telegram-group-box">
-                <p style="color:#ff4444;">❌ باید عضو گروه ما بشی</p>
-                <a href="https://t.me/gbkhvv" target="_blank" class="telegram-link">ورود به گروه</a>
-                <br>
-                <button class="btn-glass" id="checkTelegramBtn" style="margin-top:15px;">عضو شدم، بریم</button>
-            </div>
-            <button class="btn-glass btn-gold hidden" id="nextQuestionBtn">سوال بعدی ➡️</button>
-        </div>
-
-        <!-- مرحله 6 -->
-        <div id="step6" class="step hidden">
-            <div class="emoji-big">💍</div>
-            <h1>حاضری با <span id="partnerNameDisplay4">...</span> ازدواج کنی؟</h1>
-            <div class="flex">
-                <button class="btn-glass btn-gold big-yes" id="yesBtnMarriage">بله ❤️</button>
-                <button class="btn-glass no-btn" id="noBtnMarriage">نه</button>
-            </div>
-            <p id="marriageMessage" style="margin-top:22px; min-height:45px;"></p>
-        </div>
-
-        <!-- مرحله 7 -->
-        <div id="step7" class="step hidden">
-            <div class="emoji-big">🎉</div>
-            <h1>تموم شد عزیزم!</h1>
-            <p style="font-size:1.3em;">اگه خوشت اومد بگو</p>
-            <div class="final-milk">شیر مادرت مبین</div>
-            <br>
-            <a href="https://t.me/PV_MR_REACHARD" target="_blank" class="telegram-link">آیدی تلگرام من</a>
-            <br><br>
-            <button class="btn-glass" id="restartBtn">🔄 شروع دوباره</button>
-        </div>
+<div class="glass" id="app">
+    <!-- مرحله 0: اسم و جنسیت کاربر -->
+    <div id="step0" class="step">
+        <div class="emoji-big">💫</div>
+        <h1>خوش آمدی عزیز</h1>
+        <p>اول خودتو معرفی کن:</p>
+        <input type="text" id="userNameInput" placeholder="اسم خودت رو بنویس..." class="input-glass">
+        <br>
+        <select id="userGenderSelect" class="input-glass">
+            <option value="خانوم">خانوم</option>
+            <option value="آقا">آقا</option>
+        </select>
+        <br>
+        <button class="btn-glass btn-pink" onclick="saveUserInfo()">ثبت و ادامه</button>
     </div>
 
-    <div class="heart-rain" id="heartRain"></div>
+    <!-- مرحله 1: اسم پارتنر -->
+    <div id="step1" class="step hidden">
+        <div class="emoji-big">🥰</div>
+        <h1>حالا عشقت رو معرفی کن</h1>
+        <p>اسم <span id="partnerLabel">آقا/خانوم</span> دلت رو بنویس:</p>
+        <input type="text" id="partnerNameInput" placeholder="اسم پارتنرت..." class="input-glass">
+        <br>
+        <button class="btn-glass btn-pink" onclick="savePartner()">ثبت عشق</button>
+    </div>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', function() {
+    <!-- مرحله 2: سوال اول - عاشقشی؟ -->
+    <div id="step2" class="step hidden">
+        <div class="emoji-big">😍</div>
+        <h1 id="question1">عاشق <span id="partnerNameDisplay1">...</span> هستی؟</h1>
+        <div class="flex">
+            <button class="btn-glass btn-pink" id="yesBtn1" onclick="yesClicked1()">بله ❤️</button>
+            <button class="btn-glass no-btn" id="noBtn1" onclick="noClicked1()">نه 😤</button>
+        </div>
+        <p id="noMessage1" style="margin-top:20px; min-height:40px; font-size:1.3em;"></p>
+    </div>
 
-            let userName = '',
-                userGender = '',
-                partnerName = '';
-            let noClickCount1 = 0;
-            let noMessages1 = ['بد نیه؟', 'بچه سال', 'بلاکی', 'می‌کشمتت', 'مرگ نه', 'لت مای تو', 'چقدر بی‌مزه', 'دوباره فکر کن',
-                'آخه چرا؟'
-            ];
-            let currentQuestionIndex = 0;
-            const questions = [
-                { text: 'رو با چی می‌خوای؟', options: ['پول', 'عشق', 'قدرت'], correct: 'عشق', reward: '🎁 جایزه گرفتی!',
-                    penalty: '💰 جریمه: عضو گروه بشو' },
-                { text: 'چیزی که بیشتر دوست داری؟', options: ['خونه', 'ماشین', 'عشق'], correct: 'عشق',
-                    reward: '🎁 جایزه گرفتی!', penalty: '💰 جریمه: عضو گروه بشو' },
-                { text: 'بهترین هدیه برای عشقت چیه؟', options: ['گل', 'عشق', 'سفر'], correct: 'عشق',
-                    reward: '🎁 جایزه گرفتی!', penalty: '💰 جریمه: عضو گروه بشو' }
-            ];
-            let marriageNoClick = 0;
+    <!-- مرحله 3: بوسه بزرگ -->
+    <div id="step3" class="step hidden">
+        <div class="kiss-full">💋</div>
+        <p style="font-size:2em; margin-top:20px;">بوس مخصوص خودت!</p>
+        <button class="btn-glass" onclick="goToStep4()">ادامه ❤️</button>
+    </div>
 
-            // Helper
-            function showStep(id) {
-                document.querySelectorAll('.step').forEach(el => el.classList.add('hidden'));
-                document.getElementById(id).classList.remove('hidden');
-            }
+    <!-- مرحله 4: درصد عشق -->
+    <div id="step4" class="step hidden">
+        <div class="emoji-big">💘</div>
+        <h1>چقدر عاشق <span id="partnerNameDisplay2">...</span> هستی؟</h1>
+        <div class="love-percent" id="percentDisplay">❤️ 0%</div>
+        <input type="range" min="0" max="100" value="50" id="loveSlider" oninput="updatePercent()" style="width:85%;">
+        <div class="reaction" id="reactionDisplay">😐</div>
+        <button class="btn-glass btn-pink" onclick="goToStep5()">مرحله بعد</button>
+    </div>
 
-            function startHeartRain() {
-                const container = document.getElementById('heartRain');
-                container.innerHTML = '';
-                const emojis = ['❤️', '💖', '💗', '💓', '💘', '💝', '🥰', '😍', '💋'];
-                for (let i = 0; i < 60; i++) {
-                    let span = document.createElement('span');
-                    span.innerText = emojis[Math.floor(Math.random() * emojis.length)];
-                    span.style.left = Math.random() * 100 + '%';
-                    span.style.animationDuration = (2.5 + Math.random() * 4) + 's';
-                    span.style.fontSize = (1.8 + Math.random() * 3.5) + 'em';
-                    span.style.animationDelay = Math.random() * 3 + 's';
-                    container.appendChild(span);
-                }
-                setTimeout(() => container.innerHTML = '', 6000);
-            }
+    <!-- مرحله 5: سه سوال با گزینه‌ها -->
+    <div id="step5" class="step hidden">
+        <div class="emoji-big">🤔</div>
+        <h1 id="questionText">سوال اول: <span id="partnerNameDisplay3">...</span> رو با چی می‌خوای؟</h1>
+        <div class="option-grid" id="optionsContainer">
+            <button class="option-btn" onclick="checkAnswer(0, 'پول')">💰 پول</button>
+            <button class="option-btn" onclick="checkAnswer(0, 'عشق')">❤️ عشق</button>
+            <button class="option-btn" onclick="checkAnswer(0, 'قدرت')">👑 قدرت</button>
+        </div>
+        <p id="feedbackText" style="margin:10px 0; font-size:1.2em;"></p>
+        <div id="penaltyArea" class="hidden telegram-group-box">
+            <p>❌ اشتباه! باید عضو گروه ما بشی:</p>
+            <a href="https://t.me/gbkhvv" target="_blank" class="telegram-link">ورود به گروه</a>
+            <br>
+            <button class="btn-glass" onclick="checkTelegramJoin()">عضو شدم، بریم</button>
+        </div>
+        <button class="btn-glass hidden" id="nextQuestionBtn" onclick="nextQuestion()">سوال بعدی ➡️</button>
+    </div>
 
-            // Step 0
-            document.getElementById('saveUserBtn').addEventListener('click', function() {
-                userName = document.getElementById('userNameInput').value.trim();
-                if (!userName) { alert('اسم خودت رو بنویس!'); return; }
-                userGender = document.getElementById('userGenderSelect').value;
-                document.getElementById('partnerLabel').innerText = (userGender === 'خانوم') ? 'آقا' : 'خانوم';
-                showStep('step1');
-            });
+    <!-- مرحله 6: سوال ازدواج -->
+    <div id="step6" class="step hidden">
+        <div class="emoji-big">💍</div>
+        <h1>حاضری با <span id="partnerNameDisplay4">...</span> ازدواج کنی؟</h1>
+        <div class="flex">
+            <button class="btn-glass btn-pink big-yes" id="yesBtnMarriage" onclick="yesMarriage()">بله ❤️</button>
+            <button class="btn-glass no-btn" id="noBtnMarriage" onclick="noMarriage()">نه</button>
+        </div>
+        <p id="marriageMessage" style="margin-top:20px; min-height:40px;"></p>
+    </div>
 
-            // Step 1
-            document.getElementById('savePartnerBtn').addEventListener('click', function() {
-                partnerName = document.getElementById('partnerNameInput').value.trim();
-                if (!partnerName) { alert('اسم عشقت رو بنویس!'); return; }
-                document.getElementById('partnerNameDisplay1').innerText = partnerName;
-                document.getElementById('partnerNameDisplay2').innerText = partnerName;
-                document.getElementById('partnerNameDisplay3').innerText = partnerName;
-                document.getElementById('partnerNameDisplay4').innerText = partnerName;
-                document.getElementById('question1').innerHTML = `عاشق <span id="partnerNameDisplay1">${partnerName}</span> هستی؟`;
-                showStep('step2');
-            });
+    <!-- مرحله 7: پایان -->
+    <div id="step7" class="step hidden">
+        <div class="emoji-big">🎉</div>
+        <h1>تموم شد عزیزم!</h1>
+        <p>اگه خوشت اومد بگو شیر مادرت مبین 🍼</p>
+        <a href="https://t.me/PV_MR_REACHARD" target="_blank" class="telegram-link">آیدی تلگرام من</a>
+        <br><br>
+        <button class="btn-glass" onclick="location.reload()">🔄 شروع دوباره</button>
+    </div>
+</div>
 
-            // Step 2 - No
-            document.getElementById('noBtn1').addEventListener('click', function() {
-                const noBtn = document.getElementById('noBtn1');
-                const yesBtn = document.getElementById('yesBtn1');
-                const msg = document.getElementById('noMessage1');
-                noClickCount1++;
-                let size = 1.2 + (noClickCount1 * 0.35);
-                yesBtn.style.fontSize = size + 'em';
-                yesBtn.style.transform = 'scale(' + (1 + noClickCount1 * 0.12) + ')';
-                yesBtn.style.padding = (16 + noClickCount1 * 5) + 'px ' + (34 + noClickCount1 * 8) + 'px';
-                let randomMsg = noMessages1[Math.floor(Math.random() * noMessages1.length)];
-                msg.innerText = randomMsg + ' 😜';
-                msg.style.color = '#ffd200';
-                noBtn.style.transform = 'scale(' + (1 - noClickCount1 * 0.06) + ')';
-                noBtn.style.opacity = 1 - noClickCount1 * 0.06;
-                if (noClickCount1 >= 20) noBtn.style.display = 'none';
-            });
+<!-- قلب‌های متحرک -->
+<div class="heart-rain" id="heartRain"></div>
 
-            // Step 2 - Yes
-            document.getElementById('yesBtn1').addEventListener('click', function() {
-                showStep('step3');
-                startHeartRain();
-            });
+<script>
+    let userName = '';
+    let userGender = '';
+    let partnerName = '';
+    let noClickCount1 = 0;
+    let noMessages1 = ['بد نیه؟ 😏', 'بچه سال 😂', 'بلاکی 🚫', 'می‌کشمتت 😈', 'مرگ نه 💀', 'لت مای تو 🥴', 'چقدر بی‌مزه 😒', 'دوباره فکر کن 🤔', 'آخه چرا؟ 😢'];
+    let currentQuestionIndex = 0;
+    let questions = [
+        { text: 'رو با چی می‌خوای؟', options: ['پول', 'عشق', 'قدرت'], correct: 'عشق', reward: '🎁 جایزه: یه بوسه!', penalty: '💰 جریمه: باید عضو گروه بشی!' },
+        { text: 'چیزی که بیشتر از همه دوست داری؟', options: ['خونه', 'ماشین', 'عشق'], correct: 'عشق', reward: '🎁 جایزه: یه قلبه!', penalty: '💰 جریمه: باید عضو گروه بشی!' },
+        { text: 'بهترین هدیه برای عشقت چیه؟', options: ['گل', 'عشق', 'سفر'], correct: 'عشق', reward: '🎁 جایزه: یه ابر بوسه!', penalty: '💰 جریمه: باید عضو گروه بشی!' }
+    ];
+    let marriageNoClick = 0;
 
-            // Step 3 -> 4
-            document.getElementById('goToStep4Btn').addEventListener('click', function() {
-                showStep('step4');
-                updatePercent();
-            });
+    function saveUserInfo() {
+        userName = document.getElementById('userNameInput').value.trim();
+        if (!userName) { alert('لطفاً اسم خودت رو بنویس!'); return; }
+        userGender = document.getElementById('userGenderSelect').value;
+        document.getElementById('step0').classList.add('hidden');
+        document.getElementById('step1').classList.remove('hidden');
+        let partner = (userGender === 'خانوم') ? 'آقا' : 'خانوم';
+        document.getElementById('partnerLabel').innerText = partner;
+    }
 
-            // Step 4 - range
-            document.getElementById('loveSlider').addEventListener('input', updatePercent);
+    function savePartner() {
+        partnerName = document.getElementById('partnerNameInput').value.trim();
+        if (!partnerName) { alert('اسم عشقت رو بنویس!'); return; }
+        document.getElementById('step1').classList.add('hidden');
+        document.getElementById('step2').classList.remove('hidden');
+        document.getElementById('partnerNameDisplay1').innerText = partnerName;
+        document.getElementById('partnerNameDisplay2').innerText = partnerName;
+        document.getElementById('partnerNameDisplay3').innerText = partnerName;
+        document.getElementById('partnerNameDisplay4').innerText = partnerName;
+        document.getElementById('question1').innerHTML = `عاشق <span id="partnerNameDisplay1">${partnerName}</span> هستی؟`;
+    }
 
-            function updatePercent() {
-                const val = document.getElementById('loveSlider').value;
-                document.getElementById('percentDisplay').innerText = '❤️ ' + val + '%';
-                const reaction = document.getElementById('reactionDisplay');
-                if (val < 30) reaction.innerText = '😢 ناراحت';
-                else if (val < 60) reaction.innerText = '🙂 خوبه';
-                else if (val < 80) reaction.innerText = '😊 عالی';
-                else reaction.innerText = '🥰 دیوونه';
-            }
+    function noClicked1() {
+        const noBtn = document.getElementById('noBtn1');
+        const yesBtn = document.getElementById('yesBtn1');
+        const msg = document.getElementById('noMessage1');
+        noClickCount1++;
+        let size = 1.2 + (noClickCount1 * 0.3);
+        yesBtn.style.fontSize = size + 'em';
+        yesBtn.style.transform = 'scale(' + (1 + noClickCount1 * 0.1) + ')';
+        yesBtn.style.padding = (14 + noClickCount1 * 5) + 'px ' + (30 + noClickCount1 * 8) + 'px';
+        let randomMsg = noMessages1[Math.floor(Math.random() * noMessages1.length)];
+        msg.innerText = randomMsg + ' 😜';
+        msg.style.color = '#f5576c';
+        noBtn.style.transform = 'scale(' + (1 - noClickCount1 * 0.05) + ')';
+        noBtn.style.opacity = 1 - noClickCount1 * 0.05;
+        if (noClickCount1 >= 20) {
+            noBtn.style.display = 'none';
+        }
+    }
 
-            // Step 4 -> 5
-            document.getElementById('goToStep5Btn').addEventListener('click', function() {
-                showStep('step5');
-                currentQuestionIndex = 0;
-                showQuestion();
-            });
+    function yesClicked1() {
+        document.getElementById('step2').classList.add('hidden');
+        document.getElementById('step3').classList.remove('hidden');
+        startHeartRain();
+        setTimeout(() => {
+            document.getElementById('heartRain').innerHTML = '';
+        }, 5000);
+    }
 
-            // Step 5 functions
-            function showQuestion() {
-                let q = questions[currentQuestionIndex];
-                document.getElementById('questionText').innerHTML =
-                    `سوال ${currentQuestionIndex+1}: <span id="partnerNameDisplay3">${partnerName}</span> ${q.text}`;
-                let container = document.getElementById('optionsContainer');
-                container.innerHTML = '';
-                q.options.forEach((opt, idx) => {
-                    let btn = document.createElement('button');
-                    btn.className = 'option-btn';
-                    btn.innerText = opt;
-                    btn.dataset.idx = idx;
-                    btn.dataset.value = opt;
-                    btn.addEventListener('click', function() { checkAnswer(opt); });
-                    container.appendChild(btn);
-                });
-                document.getElementById('feedbackText').innerText = '';
-                document.getElementById('penaltyArea').classList.add('hidden');
-                document.getElementById('nextQuestionBtn').classList.add('hidden');
-            }
+    function goToStep4() {
+        document.getElementById('step3').classList.add('hidden');
+        document.getElementById('step4').classList.remove('hidden');
+        updatePercent();
+    }
 
-            function checkAnswer(selected) {
-                let q = questions[currentQuestionIndex];
-                let btns = document.querySelectorAll('.option-btn');
-                btns.forEach(b => b.style.pointerEvents = 'none');
-                if (selected === q.correct) {
-                    document.getElementById('feedbackText').innerHTML = '✅ درست! ' + q.reward + ' 🎉';
-                    document.getElementById('nextQuestionBtn').classList.remove('hidden');
-                } else {
-                    document.getElementById('feedbackText').innerHTML = '❌ ' + q.penalty;
-                    document.getElementById('penaltyArea').classList.remove('hidden');
-                }
-            }
+    function updatePercent() {
+        const val = document.getElementById('loveSlider').value;
+        document.getElementById('percentDisplay').innerText = `❤️ ${val}%`;
+        const reaction = document.getElementById('reactionDisplay');
+        if (val < 30) reaction.innerText = '😢 ناراحت';
+        else if (val < 60) reaction.innerText = '🙂 خوبه';
+        else if (val < 80) reaction.innerText = '😊 عالی';
+        else reaction.innerText = '🥰 دیوونه!';
+    }
 
-            document.getElementById('checkTelegramBtn').addEventListener('click', function() {
-                document.getElementById('penaltyArea').classList.add('hidden');
-                document.getElementById('nextQuestionBtn').classList.remove('hidden');
-                document.getElementById('feedbackText').innerHTML = '✅ عالی! بریم سوال بعدی';
-            });
+    function goToStep5() {
+        document.getElementById('step4').classList.add('hidden');
+        document.getElementById('step5').classList.remove('hidden');
+        currentQuestionIndex = 0;
+        showQuestion();
+    }
 
-            document.getElementById('nextQuestionBtn').addEventListener('click', function()
+    function showQuestion() {
+        let q = questions[currentQuestionIndex];
+        document.getElementById('questionText').innerHTML = `سوال ${currentQuestionIndex+1}: <span id="partnerNameDisplay3">${partnerName}</span> ${q.text}`;
+        let container = document.getElementById('optionsContainer');
+        container.innerHTML = '';
+        q.options.forEach((opt, idx) => {
+            let btn = document.createElement('button');
+            btn.className = 'option-btn';
+            btn.innerText = opt;
+            btn.onclick = function() { checkAnswer(idx, opt); };
+            container.appendChild(btn);
+        });
+        document.getElementById('feedbackText').innerText = '';
+        document.getElementById('penaltyArea').classList.add('hidden');
+        document.getElementById('nextQuestionBtn').classList.add('hidden');
+    }
+
+    function checkAnswer(idx, selected) {
+        let q = questions[currentQuestionIndex];
+        let btns = document.querySelectorAll('.option-btn');
+        btns.forEach(b => b.style.pointerEvents = 'none');
+        if (selected === q.correct) {
+            document.getElementById('feedbackText').innerHTML = '✅ درست! ' + q.reward + ' 🎉';
+            document.getElementById('nextQuestionBtn').classList.remove('hidden');
+        } else {
+            document.getElementById('feedbackText').innerHTML = '❌ ' + q.penalty;
+            document.getElementById('penaltyArea').classList.remove('hidden');
+        }
+    }
+
+    function checkTelegramJoin() {
+        document.getElementById('penaltyArea').classList.add('hidden');
+        document.getElementById('nextQuestionBtn').classList.remove('hidden');
+        document.getElementById('feedbackText').innerHTML = '✅ عالی! عضو شدی، بریم سوال بعدی.';
+    }
+
+    function nextQuestion() {
+        currentQuestionIndex++;
+        if (currentQuestionIndex < questions.length) {
+            showQuestion();
+        } else {
+            document.getElementById('step5').classList.add('hidden');
+            document.getElementById('step6').classList.remove('hidden');
+        }
+    }
+
+    function noMarriage() {
+        const noBtn = document.getElementById('noBtnMarriage');
+        const yesBtn = document.getElementById('yesBtnMarriage');
+        const msg = document.getElementById('marriageMessage');
+        marriageNoClick++;
+        let size = 1.2 + (marriageNoClick * 0.5);
+        yesBtn.style.fontSize = size + 'em';
+        yesBtn.style.transform = 'scale(' + (1 + marriageNoClick * 0.15) + ')';
+        yesBtn.style.padding = (20 + marriageNoClick * 8) + 'px ' + (50 + marriageNoClick * 10) + 'px';
+        msg.innerText = '😏 نه؟ بازم فکر کن...';
+        msg.style.color = '#f5576c';
+        noBtn.style.transform = 'scale(' + (1 - marriageNoClick * 0.07) + ')';
+        noBtn.style.opacity = 1 - marriageNoClick * 0.07;
+        if (marriageNoClick >= 15) {
+            noBtn.style.display = 'none';
+        }
+    }
+
+    function yesMarriage() {
+        document.getElementById('step6').classList.add('hidden');
+        document.getElementById('step7').classList.remove('hidden');
+        startHeartRain();
+        setTimeout(() => {
+            document.getElementById('heartRain').innerHTML = '';
+        }, 5000);
+    }
+
+    function startHeartRain() {
+        const container = document.getElementById('heartRain');
+        container.innerHTML = '';
+        const emojis = ['❤️', '💖', '💗', '💓', '💘', '💝', '🥰', '😍', '💋'];
+        for (let i = 0; i < 50; i++) {
+            let span = document.createElement('span');
+            span.innerText = emojis[Math.floor(Math.random() * emojis.length)];
+            span.style.left = Math.random() * 100 + '%';
+            span.style.animationDuration = (2 + Math.random() * 4) + 's';
+            span.style.fontSize = (1.5 + Math.random() * 3) + 'em';
+            span.style.animationDelay = Math.random() * 3 + 's';
+            container.appendChild(span);
+        }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+        document.querySelectorAll('.step').forEach(el => el.classList.add('hidden'));
+        document.getElementById('step0').classList.remove('hidden');
+    });
+</script>
+
+</body>
+</html>
